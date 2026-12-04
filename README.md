@@ -38,7 +38,7 @@ A Food Inventory & Expiry Analytics System built using Python to help small food
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/hannaelizabeth171-hanora/stocke-food-inventory-analytics.git
 ```
 
 Navigate to the project folder:
