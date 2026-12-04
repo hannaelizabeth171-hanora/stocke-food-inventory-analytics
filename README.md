@@ -1,10 +1,10 @@
 
-# STOCKÉ 
+STOCKÉ 
 ### Smarter Stock, Fresher Choices.
 
 A Food Inventory & Expiry Analytics System built using Python to help small food businesses monitor inventory, analyse sales and reduce food wastage.
 
-## ✨ Features
+✨ Features
 
 - Inventory and product management
 - Batch-wise stock tracking
@@ -14,7 +14,7 @@ A Food Inventory & Expiry Analytics System built using Python to help small food
 - Estimated financial loss analysis
 - Sales analytics and visual dashboards
 
-## 🛠️ Technologies Used
+ 🛠️ Technologies Used
 
 - Python
 - Streamlit
@@ -25,7 +25,7 @@ A Food Inventory & Expiry Analytics System built using Python to help small food
 - SQL
 - CSS
 
-## 📊 Project Modules
+📊 Project Modules
 
 1. Overview Dashboard
 2. Inventory Management
@@ -33,7 +33,7 @@ A Food Inventory & Expiry Analytics System built using Python to help small food
 4. Expiry Risk Analysis
 5. Sales Analytics
 
-## ⚙️ Installation and Setup
+⚙️ Installation and Setup
 
 Clone the repository:
 
@@ -59,10 +59,21 @@ Run the application:
 streamlit run app.py
 ```
 
-## 🎯 Objective
+ 🎯 Objective
 
 To improve inventory management, minimise food wastage and support better business decisions through data analytics.
 
-## 👩‍💻 Developed As
+👩‍💻 Developed As
 
 A B.Tech Information Technology academic and portfolio project.
+
+ 📸 Application Screenshots
+
+Overview Dashboard
+(overview.png)
+
+Expiry Risk Analysis
+(expiry.png)
+
+Sales Analytics
+(sales.png)
